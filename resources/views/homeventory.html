@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ app_name }}</title>
+    {{ vite(["resources/css/app.css", "resources/js/app.js"]) }}
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen">
+    <nav class="bg-white border-b border-slate-200 px-6 py-4">
+        <div class="max-w-5xl mx-auto flex justify-between items-center">
+            <span class="font-bold text-xl text-indigo-600">{{ app_name }}</span>
+            <span class="text-sm text-slate-500">Day 1 — Foundation</span>
+        </div>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-6 py-10">
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+            <h1 class="text-2xl font-bold">{{ app_name }}</h1>
+            <p class="text-slate-600 mt-1">{{ subtitle }}</p>
+            
+            <div class="mt-6 inline-block bg-indigo-50 text-indigo-700 px-4 py-2 rounded-lg text-sm font-medium">
+                Total Barang Tercatat: {{ total_items }}
+            </div>
+        </div>
+    </main>
+</body>
+</html>

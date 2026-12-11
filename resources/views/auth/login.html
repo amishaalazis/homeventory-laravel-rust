@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Masuk — Homeventory</title>
+    {{ vite(["resources/css/app.css", "resources/js/app.js"]) }}
+</head>
+<body class="bg-slate-50 min-h-screen flex items-center justify-center p-4">
+    <div class="bg-white p-8 rounded-xl shadow-sm border border-slate-200 w-full max-w-md">
+        <h1 class="text-xl font-bold text-slate-800">Masuk ke Homeventory</h1>
+        <p class="text-sm text-slate-500 mt-1">Gunakan akun yang sudah terdaftar.</p>
+
+        <form action="/login" method="POST" class="mt-6 space-y-4">
+            {{ csrf_field() }}
+            <div>
+                <label class="block text-sm font-medium text-slate-700">Email</label>
+                <input type="email" name="email" required class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm">
+            </div>
+            <div>
+                <label class="block text-sm font-medium text-slate-700">Password</label>
+                <input type="password" name="password" required class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm">
+            </div>
+            <button type="submit" class="w-full bg-indigo-600 text-white py-2 rounded-lg text-sm font-medium hover:bg-indigo-700">
+                Masuk
+            </button>
+        </form>
+        <p class="text-xs text-center text-slate-500 mt-4">
+            Belum punya akun? <a href="/register" class="text-indigo-600 font-medium">Daftar dulu</a>
+        </p>
+    </div>
+</body>
+</html>
